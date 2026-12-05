@@ -43,7 +43,7 @@ document.querySelectorAll('.device-stage').forEach(stage=>{
  function paint(){device.style.setProperty('--device-yaw',yaw+'deg');device.style.setProperty('--device-pitch',pitch+'deg');const backFacing=Math.cos(yaw*Math.PI/180)<0;device.style.setProperty('--shine-x',(50+Math.sin(yaw*Math.PI/180)*32)+'%');device.style.setProperty('--shine-y',(28+pitch*.45)+'%');device.dataset.back=String(backFacing);screen.inert=sleeping||backFacing;}
  function reset(){yaw=initial.yaw;pitch=initial.pitch;paint();}
  function feedback(text){toast.textContent=text;toast.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.hidden=true,1100);}
- const isControl=target=>target.closest('button,a,input,select,textarea,label,[role=tab],.profile-flipper,.sticker-tray');
+ const isControl=target=>target.closest('button,a,input,select,textarea,label,summary,[role=tab],.profile-flipper,.sticker-tray,.preview-calendar-scroll');
  stage.addEventListener('pointerdown',event=>{
   if(event.button!==0||event.isPrimary===false||isControl(event.target))return;
   drag={id:event.pointerId,x:event.clientX,y:event.clientY,yaw,pitch,touch:event.pointerType==='touch',active:false};

@@ -1,6 +1,6 @@
 /* UX06: shared app surfaces, readable controls, no ornamental borders. */
 @font-face{font-family:WanjuSans;src:url('./assets/fonts/NotoSansKR.woff2') format('woff2');font-weight:100 900;font-display:swap}
-:root{--paper:#fbfaf6;--ink:#3e3028;--muted:#685f55;--yellow:#fff0b0;--cream:#f5efdf;--peach:#f8e4d6;--line:#e4dfd5;--focus:#91691b;--glass:rgba(255,254,250,.9)}
+:root{--paper:#fbfaf6;--ink:#3e3028;--muted:#685f55;--yellow:#ffda66;--cream:#f4eddb;--surface:#fffefa;--green:#e4ebdd;--peach:#f8e4d6;--line:#e4dfd5;--focus:#91691b;--glass:rgba(255,254,250,.9)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:120px}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 WanjuSans,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
@@ -21,6 +21,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 .nav-cta{background:var(--cream);font-weight:700}.menu-toggle{display:none}
 .button,.mini-button,.subtle-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:0;border-radius:18px;font-size:1rem;font-weight:650;transition:background .18s,transform .18s}
 .primary,.mini-button{background:var(--ink);color:var(--paper)}
+.button.primary{background:var(--yellow);color:var(--ink)}
 .secondary,.subtle-button{background:var(--cream);color:var(--ink)}
 .button:hover,.mini-button:hover,.subtle-button:hover{transform:translateY(-2px)}
 .button:active,.mini-button:active,.subtle-button:active{transform:scale(.98)}
